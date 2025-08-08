@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <title>Color Runner Cube</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <div id="score">Score: 0</div>
+      <div id="instructions">
+        <div><strong>Controls</strong></div>
+        <div>Left/Right: switch lanes (roll)</div>
+        <div>Up/Down: roll forward/backward (change front face)</div>
+        <div>R or Space: restart</div>
+      </div>
+      <div id="message" class="hidden"></div>
+    </div>
+
+    <!-- Three.js from CDN -->
+    <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+
+    <!-- Game logic -->
+    <script type="module" src="/src/game.js"></script>
+  </body>
+</html>
