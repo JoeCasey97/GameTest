@@ -1,0 +1,55 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0e0f13;
+  color: #e6e6e6;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+canvas {
+  display: block;
+}
+
+#hud {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  pointer-events: none;
+}
+
+#score {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  padding: 6px 10px;
+  background: rgba(0,0,0,0.35);
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+#instructions {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  text-align: right;
+  padding: 6px 10px;
+  background: rgba(0,0,0,0.35);
+  border-radius: 8px;
+  line-height: 1.35;
+}
+
+#message {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0,0,0,0.55);
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.hidden { display: none; }
